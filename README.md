@@ -274,6 +274,8 @@ I build intelligent systems that connect AI models with real business operations
 
 ## 🏆 Achievements & Hackathons
 
+🥇 **1st Place — Model Kombat, NaSCon ’26** — Built an autonomous Street Fighter II AI agent in a 24-hour challenge at FAST-NUCES Islamabad.
+
 🏅 **Honorable Mention — International Youth AI Competition**  
 Recognized by the International AI Youth Education Society for **PotholeRadar** in recognition of outstanding achievement in international youth AI competitions held between **June 1, 2026, and September 1, 2026**. Issued on **September 30, 2026**.
 
@@ -334,6 +336,8 @@ Developed an AI-focused application integrating Generative AI capabilities.
 ---
 
 ## 🎖️ Certifications
+
+- 🎓 **Generative and Agentic AI Application Developer Certificate** — HEC (Higher Education Commission), Pakistan, 2026
 
 - 🎓 **Generative AI Developer** — HEC (Higher Education Commission), 2026
 - 🎓 **Google Python Crash Course** — Google Developers
