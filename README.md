@@ -292,7 +292,7 @@ Participated in a national-level AI competition at a leading engineering institu
 Developed an AI-focused application integrating Generative AI capabilities.
 
 
-🥇 **AI Seekho 2026 Google Antigravity National Hackathon**  
+<small>🥇 AI Seekho 2026 Google Antigravity National Hackathon</small>  
 *Google for Developers × Telenor × Innovista*  
 Developed an AI-orchestrated project demonstrating rapid prototyping, cross-functional teamwork, and AI-native development methodologies.
 ---
