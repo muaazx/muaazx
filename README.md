@@ -110,7 +110,7 @@ I work with businesses to identify repetitive processes, connect their existing 
 
 ## 🚀 Featured Projects
 
-### 1. Gus — AI Business Offsider for Australian Trade Businesses
+### 1. Gus — AI Business Offsider for Every Business
 
 **An AI-powered business assistant built for every business, such as builders, plumbers, electricians, carpenters, and contractors.**
 
