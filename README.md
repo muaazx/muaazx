@@ -130,7 +130,27 @@ Gus acts as a digital business offsider for trade businesses. It runs primarily 
 
 ---
 
-### 2. 🌾 AgriSol — AI Agricultural Intelligence Platform
+### 2. 🚦 [Green-Light](https://github.com/muaazx/Green-Light) — Human-in-the-Loop WhatsApp AI Agent & Operations Assistant
+
+**An AI-powered mobile command center that lets founders and business owners review, edit, and approve emails, calendar bookings, emergency alerts, and LinkedIn posts directly from WhatsApp.**
+
+Business owners and operators lose hours switching between email inboxes, calendars, and social platforms—or miss urgent leads when away from a desk. **Green-Light** solves this by routing everyday operational workflows into a single WhatsApp thread with interactive human-in-the-loop approval controls. Instead of letting AI send unverified messages or forcing owners into a separate dashboard, Green-Light prepares drafts, escalates emergencies, and waits for a one-tap "green light" before executing—while keeping communication active 24/7 even outside WhatsApp's standard 24-hour messaging window.
+
+**Key Features:**
+
+* ✅ **Human-in-the-Loop WhatsApp Approvals** — Interactive quick-reply buttons (`Approve`, `Edit`, `Reject`) let owners authorize or refine AI-drafted actions directly inside WhatsApp in seconds
+* ⏱️ **24-Hour Window Bypass via Meta Utility Templates** — Tracks customer messaging windows and seamlessly switches to approved Meta Utility templates so alerts and follow-ups still deliver after the 24-hour session window expires
+* 📧 **Intelligent Email Triage & Draft Replies** — Monitors incoming Gmail messages, classifies intent and urgency, drafts context-aware replies, and sends them only after owner approval
+* 🚨 **Instant Emergency Escalation Alerts** — Detects time-critical or emergency customer requests and triggers immediate priority WhatsApp notifications so urgent issues are never missed
+* 📅 **Automated Calendar Scheduling** — Coordinates meeting availability and manages client bookings through integrated Google Calendar workflows
+* 💼 **Media-to-LinkedIn Publishing Pipeline** — Turns raw photos, media, or notes sent on WhatsApp into polished LinkedIn posts, previews the draft for approval, and publishes directly once green-lit
+* 🗄️ **Window & Draft State Orchestration** — Tracks active 24-hour messaging windows, template states, and multi-step draft approval lifecycles in a persistent PostgreSQL database
+
+**Technologies & Integrations:** LLMs, WhatsApp Cloud API, Meta Utility Templates, Interactive Webhooks, Gmail API, Google Calendar API, LinkedIn API, Supabase (PostgreSQL), and Backend Workflow Orchestration
+
+---
+
+### 3. 🌾 AgriSol — AI Agricultural Intelligence Platform
 
 **An intelligent agricultural assistant for Pakistani farmers powered by Generative AI.**
 
@@ -150,7 +170,7 @@ Advanced AI-driven platform combining satellite imagery analysis, crop health mo
 
 ---
 
-### 3. 📈 Investo — AI-Powered Investment Advisor Platform
+### 4. 📈 Investo — AI-Powered Investment Advisor Platform
 
 **An AI-powered investment advisor that helps users make smarter investment decisions by analyzing real-estate and financial data.**
 
@@ -168,7 +188,7 @@ Investo combines AI-driven analysis, financial data ingestion, and a responsive 
 
 ---
 
-### 4. 🛣️ PotholeRadar — Smart Road Damage Reporting Platform
+### 5. 🛣️ PotholeRadar — Smart Road Damage Reporting Platform
 
 **A modern, premium full-stack web application that helps citizens report and track road damage in real time.**
 
@@ -186,7 +206,7 @@ PotholeRadar uses location-aware reporting, spatial duplicate prevention, photog
 
 ---
 
-### 5. 💼 Rolled — Business Management SaaS
+### 6. 💼 Rolled — Business Management SaaS
 
 **An all-in-one business operations platform for invoicing, payroll, and staff management.**
 
@@ -205,7 +225,7 @@ PotholeRadar uses location-aware reporting, spatial duplicate prevention, photog
 
 ---
 
-### 6. 🏥 Smart Doctor Connect AI — AI Healthcare Assistant
+### 7. 🏥 Smart Doctor Connect AI — AI Healthcare Assistant
 
 **An AI-driven healthcare platform demonstrating LLM integration and intelligent query processing.**
 
@@ -220,7 +240,7 @@ PotholeRadar uses location-aware reporting, spatial duplicate prevention, photog
 
 ---
 
-### 7. 🎓 CamFord Academiya — Educational Institute Platform
+### 8. 🎓 CamFord Academiya — Educational Institute Platform
 
 **Professional website for a premium O and A Level coaching institution.**
 
@@ -236,7 +256,7 @@ PotholeRadar uses location-aware reporting, spatial duplicate prevention, photog
 
 ---
 
-### 8. 💱 CurrencyX — Real-Time Currency Converter
+### 9. 💱 CurrencyX — Real-Time Currency Converter
 
 **Lightweight currency conversion application supporting more than 150 currencies.**
 
