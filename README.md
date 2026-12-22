@@ -431,7 +431,7 @@ A lightweight currency conversion application supporting more than 150 currencie
 - Integrate business platforms using APIs, webhooks, and automated workflows.
 - Develop and maintain full-stack AI applications.
 
-### Full-Stack Developer Intern — ILSA Interactive Software House
+### Full-Stack Developer — ILSA Interactive Software House
 
 - Developed responsive frontend and backend components.
 - Contributed to full-stack web application development.
@@ -509,11 +509,23 @@ A lightweight currency conversion application supporting more than 150 currencie
 
 ---
 
-## 👥 Professional Communities
 
-- Google Developer Groups on Campus — IST
-- Artificial Intelligence Community of Pakistan
-- AWS Student Builders Group — IST
+## 👥 Professional Communities & Leadership
+
+### Google Developer Groups on Campus — IST
+- **Developer Advocate** — Technical Team
+- **Design Associate** — Team Design
+
+### AWS Student Builders Group — IST
+- **Director** — Team Events
+- **Technical Associate** — Team Cloud Computing
+
+### Institute of Space Technology (IST), Islamabad
+- **Member** — Student Management Team (SMT)
+- Organized, coordinated, and managed various university events and student initiatives.
+
+### Artificial Intelligence Community of Pakistan (AICP)
+- **Events Volunteer** — AI-focused workshops, technical sessions, and community engagement.
 
 ---
 
