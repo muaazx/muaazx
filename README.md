@@ -421,6 +421,7 @@ A lightweight currency conversion application supporting more than 150 currencie
 
 ---
 
+
 ## 💼 Professional Experience
 
 ### AI Engineer — Inova AI Solutions
@@ -429,6 +430,20 @@ A lightweight currency conversion application supporting more than 150 currencie
 - Build LLM-powered agents and conversational interfaces.
 - Integrate business platforms using APIs, webhooks, and automated workflows.
 - Develop and maintain full-stack AI applications.
+
+### Full-Stack Developer Intern — ILSA Interactive Software House
+
+- Developed responsive frontend and backend components.
+- Contributed to full-stack web application development.
+- Worked with REST APIs, databases, and modern web technologies.
+- Collaborated within agile software development teams.
+
+### AI Automation Engineer — BarqSol Technologies
+
+- Developed AI-powered business automation solutions.
+- Built intelligent agents and automated workflows.
+- Integrated LLMs, third-party APIs, and business platforms.
+- Implemented automation systems to streamline business operations.
 
 ### Independent AI Engineer & Automation Specialist
 
@@ -443,12 +458,6 @@ A lightweight currency conversion application supporting more than 150 currencie
 - Develop modern SaaS applications using React, Next.js, Node.js, and FastAPI.
 - Integrate Gemini, Vertex AI, OpenAI, and other AI services.
 - Design backend architectures, authentication systems, and database workflows.
-
-### Web Development Internship — ILSA Interactive
-
-- Contributed to full-stack web development projects.
-- Developed frontend and backend components.
-- Participated in agile software development workflows.
 
 ### Artificial Intelligence Internship — CodeAlpha
 
